@@ -2,39 +2,63 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* Peanech Hotel - Luxury Design System */
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Hotel luxury palette */
+    --background: 45 20% 98%;
+    --foreground: 30 25% 8%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 30 25% 8%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 30 25% 8%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Luxury gold primary */
+    --primary: 38 85% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 42 100% 70%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Warm neutral secondary */
+    --secondary: 35 15% 90%;
+    --secondary-foreground: 30 25% 15%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    /* Elegant muted tones */
+    --muted: 40 10% 95%;
+    --muted-foreground: 30 10% 40%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Rich accent */
+    --accent: 25 60% 45%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 35 20% 88%;
+    --input: 35 20% 92%;
+    --ring: 38 85% 55%;
+
+    /* Custom hotel design tokens */
+    --hotel-gold: 38 85% 55%;
+    --hotel-bronze: 25 60% 45%;
+    --hotel-cream: 45 40% 96%;
+    --hotel-dark: 30 25% 8%;
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(38 85% 55%), hsl(25 60% 45%));
+    --gradient-luxury: linear-gradient(180deg, hsl(45 40% 96%), hsl(35 15% 90%));
+    --gradient-overlay: linear-gradient(180deg, transparent, hsl(30 25% 8% / 0.4));
+    
+    /* Shadows */
+    --shadow-luxury: 0 20px 60px -10px hsl(38 85% 55% / 0.2);
+    --shadow-elegant: 0 10px 40px -5px hsl(30 25% 8% / 0.15);
+    --shadow-card: 0 4px 20px hsl(30 25% 8% / 0.1);
+    
+    /* Transitions */
+    --transition-luxury: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --transition-smooth: all 0.3s ease-out;
 
     --radius: 0.5rem;
 
@@ -56,33 +80,46 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
+    /* Hotel luxury palette - Dark Mode */
+    --background: 30 25% 8%;
+    --foreground: 45 20% 95%;
 
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
+    --card: 30 20% 10%;
+    --card-foreground: 45 20% 95%;
 
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 30 20% 10%;
+    --popover-foreground: 45 20% 95%;
 
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    /* Luxury gold primary - enhanced for dark */
+    --primary: 42 100% 70%;
+    --primary-foreground: 30 25% 8%;
+    --primary-glow: 45 100% 80%;
 
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
+    /* Warm neutral secondary - dark adjusted */
+    --secondary: 30 15% 15%;
+    --secondary-foreground: 45 20% 85%;
 
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    /* Elegant muted tones - dark */
+    --muted: 30 10% 12%;
+    --muted-foreground: 35 8% 60%;
 
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
+    /* Rich accent - dark */
+    --accent: 25 60% 55%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
+    --border: 30 15% 20%;
+    --input: 30 15% 18%;
+    --ring: 42 100% 70%;
+
+    /* Custom hotel design tokens - dark mode */
+    --hotel-gold: 42 100% 70%;
+    --hotel-bronze: 25 60% 55%;
+    --hotel-cream: 35 20% 15%;
+    --hotel-dark: 45 20% 95%;
+    
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
