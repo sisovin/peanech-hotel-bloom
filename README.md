@@ -1,73 +1,101 @@
-# Welcome to your Lovable project
+# Peanech Hotel Bloom
 
-## Project info
+Peanech Hotel Bloom is a luxury hotel management platform designed to deliver a premium digital experience for both guests and administrators. This project implements a modern, elegant, and highly functional interface, tailored for luxury hospitality brands.
 
-**URL**: https://lovable.dev/projects/f4b846c0-b701-48f8-ab39-85f9111d2485
+## ✨ Key Features
 
-## How can I edit this code?
+### 🎨 Luxury Design System
+- **Gold/Navy Theme:** Custom color palette with luxury-gold and luxury-navy variants for a sophisticated look.
+- **Elegant Typography:** Playfair Display (serif) for headings and Inter (sans-serif) for body text.
+- **Smooth Animations:** Fade-in, slide-up, and hover effects throughout the UI for a refined user experience.
 
-There are several ways of editing your application.
+### 🏨 Hero Section
+- Eye-catching gradient background with luxury navy colors.
+- Comprehensive search bar with location, dates, and guest selection.
+- Professional styling with backdrop blur effects.
 
-**Use Lovable**
+### 🏆 Hotel Cards
+- Stylish cards with hover animations and scale effects.
+- Star ratings, pricing, and amenities display.
+- Featured badges and status indicators.
+- Professional hotel images from Unsplash.
+- Action buttons for booking, editing, and deleting.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/f4b846c0-b701-48f8-ab39-85f9111d2485) and start prompting.
+### 📱 Responsive Navigation
+- Mobile-friendly header with collapsible menu.
+- Elegant logo and admin badge.
+- Smooth transitions and hover effects.
 
-Changes made via Lovable will be committed automatically to this repo.
+### 🔍 Advanced Search & Filters
+- Real-time search by hotel name and location.
+- Filter tabs: All, Active, Featured, Inactive.
+- Sorting options: Price, Name, Rating, Date.
+- Responsive filter layout for all devices.
 
-**Use your preferred IDE**
+### 📊 Dashboard Features
+- Statistics cards with trend indicators.
+- Hotel grid with mock data (6 sample hotels).
+- Add/Edit hotel dialogs with comprehensive forms.
+- Professional hotel management interface for admins.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### 🎯 Technical Enhancements
+- Custom Tailwind classes for luxury styling.
+- Smooth transitions and animations.
+- Mobile-first responsive design.
+- Professional color scheme and typography.
+- Enhanced form styling with luxury theme.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## 🚀 Getting Started
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+1. **Install dependencies:**
+   ```sh
+   npm install
+   ```
+2. **Start the development server:**
+   ```sh
+   npm start
+   ```
+3. **Open in browser:**
+   Visit [http://localhost:5173](http://localhost:5173) to view the app.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+---
 
-# Step 3: Install the necessary dependencies.
-npm i
+## 📁 Project Structure
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+- `src/` — Main source code
+  - `components/` — UI components (Hero, Navigation, Hotel Cards, etc.)
+  - `pages/` — Page components (Dashboard, Booking, About, etc.)
+  - `hooks/` — Custom React hooks
+  - `lib/` — Utility functions
+- `public/` — Static assets
+- `tailwind.config.ts` — Tailwind CSS configuration
+- `vite.config.ts` — Vite configuration
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🖌️ Design Highlights
 
-**Use GitHub Codespaces**
+- **Color Palette:**
+  - `luxury-gold`: #FFD700
+  - `luxury-navy`: #0A2342
+- **Typography:**
+  - Headings: Playfair Display
+  - Body: Inter
+- **Animations:**
+  - Fade-in, slide-up, and hover transitions
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+---
 
-## What technologies are used for this project?
+## 🙌 Credits
 
-This project is built with:
+- Hotel images: [Unsplash](https://unsplash.com/)
+- Fonts: [Google Fonts - Playfair Display](https://fonts.google.com/specimen/Playfair+Display), [Inter](https://fonts.google.com/specimen/Inter)
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+---
 
-## How can I deploy this project?
+## 📜 License
 
-Simply open [Lovable](https://lovable.dev/projects/f4b846c0-b701-48f8-ab39-85f9111d2485) and click on Share -> Publish.
+This project is for demonstration and educational purposes.
 
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
